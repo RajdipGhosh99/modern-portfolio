@@ -1,12 +1,12 @@
 import { Component, signal } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { EXPERIENCES, EDUCATION_LIST } from '../../core/data/portfolio-data';
 import { Experience } from '../../core/models/portfolio.models';
 
 @Component({
   selector: 'app-experience',
   standalone: true,
-  imports: [CommonModule],
+  imports: [],
   templateUrl: './experience.component.html',
   styleUrl: './experience.component.scss'
 })

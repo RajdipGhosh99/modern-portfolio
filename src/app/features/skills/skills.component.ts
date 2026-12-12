@@ -1,12 +1,12 @@
 import { Component, signal, computed } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { SKILL_ITEMS } from '../../core/data/portfolio-data';
 import { SkillItem } from '../../core/models/portfolio.models';
 
 @Component({
   selector: 'app-skills',
   standalone: true,
-  imports: [CommonModule],
+  imports: [],
   templateUrl: './skills.component.html',
   styleUrl: './skills.component.scss'
 })

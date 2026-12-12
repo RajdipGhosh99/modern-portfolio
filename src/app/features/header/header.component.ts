@@ -1,5 +1,5 @@
 import { Component, signal, HostListener, inject, PLATFORM_ID } from '@angular/core';
-import { CommonModule, isPlatformBrowser } from '@angular/common';
+import { isPlatformBrowser } from '@angular/common';
 import { PORTFOLIO_PROFILE } from '../../core/data/portfolio-data';
 import { ThemeService } from '../../core/services/theme.service';
 import { SeoService } from '../../core/services/seo.service';
@@ -7,7 +7,7 @@ import { SeoService } from '../../core/services/seo.service';
 @Component({
   selector: 'app-header',
   standalone: true,
-  imports: [CommonModule],
+  imports: [],
   templateUrl: './header.component.html',
   styleUrl: './header.component.scss'
 })
