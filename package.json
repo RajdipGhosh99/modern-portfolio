@@ -17,7 +17,6 @@
     "vercel-build": "npm run build:prod"
   },
   "dependencies": {
-    "@angular/animations": "^19.1.0",
     "@angular/common": "^19.1.0",
     "@angular/compiler": "^19.1.0",
     "@angular/core": "^19.1.0",
@@ -27,7 +26,7 @@
     "@angular/router": "^19.1.0",
     "@angular/ssr": "^19.1.0",
     "@iconscout/unicons": "^4.2.0",
-    "bootstrap": "^5.3.8",
+    "bootstrap": "^5.3.9",
     "compression": "^1.8.1",
     "express": "^4.21.2",
     "rxjs": "~7.8.1",
@@ -40,8 +39,7 @@
     "@types/compression": "^1.8.1",
     "@types/express": "^5.0.0",
     "@types/node": "^22.10.5",
-    "sass": "^1.83.0",
-    "sharp": "^0.35.4",
+    "sass": "^1.109.0",
     "typescript": "~5.7.3"
   }
 }

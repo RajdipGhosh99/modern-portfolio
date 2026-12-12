@@ -39,7 +39,10 @@
             "prerender": false,
             "ssr": {
               "entry": "src/server.ts"
-            }
+            },
+            "allowedCommonJsDependencies": [
+              "compression"
+            ]
           },
           "configurations": {
             "production": {

@@ -28,10 +28,9 @@ modern-portfolio/
 ├── public/                       # Static public assets served at root
 │   ├── assets/img/               # Project screenshots, avatars, skill SVGs
 │   │   ├── portfolio/            # Featured system showcase images
-│   │   ├── PwaImages/            # iOS and Android launcher icons
+│   │   ├── PwaImages/            # Android launcher icons
 │   │   ├── skills/               # Clean SVG vector tech stack icons
 │   │   ├── og-preview.png        # 1200x630 social sharing card (<300 KB)
-│   │   ├── og-square.png         # 800x800 square thumbnail card
 │   │   └── rajdip-avatar.png     # Master transparent portrait source
 │   ├── favicon.ico               # Standard browser favicon
 │   ├── favicon.svg               # Crisp vector favicon
