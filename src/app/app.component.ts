@@ -1,4 +1,4 @@
-import { Component, OnInit, signal, HostListener, inject, PLATFORM_ID } from '@angular/core';
+import { Component, OnInit, signal, HostListener, inject, PLATFORM_ID, ChangeDetectionStrategy } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
 import { RouterOutlet } from '@angular/router';
 import { SeoService } from './core/services/seo.service';
@@ -14,6 +14,7 @@ import { FooterComponent } from './features/footer/footer.component';
     FooterComponent
 ],
   templateUrl: './app.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './app.component.scss'
 })
 export class AppComponent implements OnInit {

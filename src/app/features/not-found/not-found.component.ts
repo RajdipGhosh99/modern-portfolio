@@ -1,4 +1,4 @@
-import { Component, OnInit, inject } from '@angular/core';
+import { Component, OnInit, inject, ChangeDetectionStrategy } from '@angular/core';
 
 import { RouterModule, Router } from '@angular/router';
 import { SeoService } from '../../core/services/seo.service';
@@ -9,6 +9,7 @@ import { environment } from '../../../environments/environment';
   standalone: true,
   imports: [RouterModule],
   templateUrl: './not-found.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./not-found.component.scss']
 })
 export class NotFoundComponent implements OnInit {

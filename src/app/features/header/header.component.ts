@@ -1,4 +1,4 @@
-import { Component, signal, HostListener, inject, PLATFORM_ID } from '@angular/core';
+import { Component, signal, HostListener, inject, PLATFORM_ID, ChangeDetectionStrategy } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
 import { PORTFOLIO_PROFILE } from '../../core/data/portfolio-data';
 import { ThemeService } from '../../core/services/theme.service';
@@ -9,6 +9,7 @@ import { SeoService } from '../../core/services/seo.service';
   standalone: true,
   imports: [],
   templateUrl: './header.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './header.component.scss'
 })
 export class HeaderComponent {

@@ -1,4 +1,4 @@
-import { Component, signal, computed } from '@angular/core';
+import { Component, signal, computed, ChangeDetectionStrategy } from '@angular/core';
 
 import { SKILL_ITEMS } from '../../core/data/portfolio-data';
 import { SkillItem } from '../../core/models/portfolio.models';
@@ -8,6 +8,7 @@ import { SkillItem } from '../../core/models/portfolio.models';
   standalone: true,
   imports: [],
   templateUrl: './skills.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './skills.component.scss'
 })
 export class SkillsComponent {

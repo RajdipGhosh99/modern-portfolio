@@ -1,4 +1,4 @@
-import { Component, signal, computed } from '@angular/core';
+import { Component, signal, computed, ChangeDetectionStrategy } from '@angular/core';
 
 import { PROJECTS } from '../../core/data/portfolio-data';
 import { Project } from '../../core/models/portfolio.models';
@@ -8,6 +8,7 @@ import { Project } from '../../core/models/portfolio.models';
   standalone: true,
   imports: [],
   templateUrl: './projects.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './projects.component.scss'
 })
 export class ProjectsComponent {

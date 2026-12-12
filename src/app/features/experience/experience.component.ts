@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, ChangeDetectionStrategy } from '@angular/core';
 
 import { EXPERIENCES, EDUCATION_LIST } from '../../core/data/portfolio-data';
 import { Experience } from '../../core/models/portfolio.models';
@@ -8,6 +8,7 @@ import { Experience } from '../../core/models/portfolio.models';
   standalone: true,
   imports: [],
   templateUrl: './experience.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './experience.component.scss'
 })
 export class ExperienceComponent {

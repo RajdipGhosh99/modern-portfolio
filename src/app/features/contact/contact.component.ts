@@ -1,4 +1,4 @@
-import { Component, signal, inject, PLATFORM_ID } from '@angular/core';
+import { Component, signal, inject, PLATFORM_ID, ChangeDetectionStrategy } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { PORTFOLIO_PROFILE } from '../../core/data/portfolio-data';
@@ -8,6 +8,7 @@ import { PORTFOLIO_PROFILE } from '../../core/data/portfolio-data';
   standalone: true,
   imports: [FormsModule],
   templateUrl: './contact.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './contact.component.scss'
 })
 export class ContactComponent {
