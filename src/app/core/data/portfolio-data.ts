@@ -164,7 +164,7 @@ export const PROJECTS: Project[] = [
     description: 'A production Manifest V3 browser extension for real-time Indian Railways running status and delay analytics directly inside train booking platforms (ConfirmTkt, IRCTC). Engineered with RxJS mutation streams, background service worker gateways, and glassmorphism HUD cards.',
     impact: 'Published on Microsoft Edge Add-ons Store. Delivers sub-second delay updates with strict 50 MB local caching and zero UI thread blocking.',
     technologies: ['Chrome Extension (MV3)', 'TypeScript', 'RxJS', 'Vite', 'Service Workers', 'Playwright', 'REST APIs'],
-    imageUrl: '/assets/img/portfolio/chrome-extension.webp',
+    imageUrl: '/assets/img/portfolio/live-train-tracker.webp',
     demoUrl: 'https://microsoftedge.microsoft.com/addons/detail/live-train-delay-tracker/pknpnmpklieceipblhgfniafbcmpakao',
     githubUrl: 'https://github.com/RajdipGhosh99/live-train-running-status-browser-extension',
     isFeatured: true
