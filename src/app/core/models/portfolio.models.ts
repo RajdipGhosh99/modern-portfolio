@@ -59,8 +59,10 @@ export interface Project {
   technologies: string[];
   imageUrl?: string;
   demoUrl?: string;
+  edgeUrl?: string;
   githubUrl?: string;
   isFeatured?: boolean;
+  label?: string;
 }
 
 export interface Education {

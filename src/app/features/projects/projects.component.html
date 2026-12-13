@@ -59,7 +59,11 @@
               
               <!-- Apple Pill Badge -->
               <span class="position-absolute top-0 end-0 m-3 apple-status-pill fs-8">
-                {{ project.id === 'live-train-delay-tracker' ? 'Chrome Extension' : (project.category === 'enterprise' ? 'Enterprise' : 'Full Stack') }}
+                @if (project.label) {
+                  {{ project.label }}
+                } @else {
+                  {{ project.id === 'live-train-delay-tracker' ? 'Chrome Extension' : (project.category === 'enterprise' ? 'Enterprise' : 'Full Stack') }}
+                }
               </span>
             </div>
 
@@ -90,7 +94,13 @@
               <div class="pt-3 mt-auto border-top border-secondary border-opacity-25 d-flex align-items-center gap-3">
                 @if (project.demoUrl) {
                   <a [href]="project.demoUrl" target="_blank" rel="noopener noreferrer" class="apple-link fs-7">
-                    <span>{{ project.id === 'live-train-delay-tracker' ? 'Edge Store' : 'Live Demo' }}</span>
+                    <span>{{ project.id === 'live-train-delay-tracker' ? 'Chrome Web Store' : 'Live Demo' }}</span>
+                    <i class="uil uil-angle-right-b fs-6"></i>
+                  </a>
+                }
+                @if (project.edgeUrl) {
+                  <a [href]="project.edgeUrl" target="_blank" rel="noopener noreferrer" class="apple-link fs-7">
+                    <span>Edge Store</span>
                     <i class="uil uil-angle-right-b fs-6"></i>
                   </a>
                 }
