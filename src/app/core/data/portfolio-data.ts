@@ -216,17 +216,17 @@ export const PROJECTS: Project[] = [
     isFeatured: true
   },
   {
-    id: 'finstagran',
-    title: 'Finstagran',
-    subtitle: 'Social Photo Feed Web Application',
+    id: 'shared-expense-tracker',
+    title: 'Shared Expense Tracker',
+    subtitle: 'Collaborative Expense Management & Settlement System',
     category: 'fullstack',
-    description: 'A modern social media photo feed web app built with Angular, Firebase, and SCSS featuring user authentication, photo uploads, likes, and responsive design.',
-    impact: 'Full user lifecycle with real-time Firebase Auth and Firestore syncing.',
-    technologies: ['Angular', 'TypeScript', 'Firebase', 'SCSS', 'RxJS'],
-    imageUrl: '/assets/img/portfolio/instaclone.webp',
-    demoUrl: 'https://finstagran.web.app/',
-    githubUrl: 'https://github.com/RajdipGhosh99/finstagran',
-    isFeatured: false
+    description: 'A collaborative expense management platform featuring real-time group settlements, receipt OCR extraction, AI-powered categorization, and automated debt-splitting algorithms. Built with Angular 22, Node.js, Drizzle ORM, and Turso (SQLite).',
+    impact: 'Streamlines group finances with automated debt-engine calculations, receipt scanning, and real-time collaborative updates.',
+    technologies: ['Angular 22', 'Node.js', 'Drizzle ORM', 'Turso (SQLite)', 'TypeScript', 'RxJS', 'AI/OCR'],
+    imageUrl: '/assets/img/portfolio/shared-expense-tracker.webp',
+    demoUrl: 'https://bhagabhagi.vercel.app/dashboard',
+    githubUrl: 'https://github.com/RajdipGhosh99/shared-expense-tracker',
+    isFeatured: true
   },
   {
     id: 'portfolio-v1',
