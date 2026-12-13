@@ -165,7 +165,7 @@ export const PROJECTS: Project[] = [
     impact: 'Published on Microsoft Edge Add-ons Store. Delivers sub-second delay updates with strict 50 MB local caching and zero UI thread blocking.',
     technologies: ['Chrome Extension (MV3)', 'TypeScript', 'RxJS', 'Vite', 'Service Workers', 'Playwright', 'REST APIs'],
     imageUrl: '/assets/img/portfolio/live-train-tracker.webp',
-    demoUrl: 'https://chrome.google.com/webstore/detail/live-train-delay-tracker/cobgngjagafbacjpahojpbmpfhbknjnd',
+    demoUrl: 'https://chromewebstore.google.com/detail/live-train-delay-tracker/cobgngjagafbacjpahojpbmpfhbknjnd',
     githubUrl: 'https://github.com/RajdipGhosh99/live-train-running-status-browser-extension',
     isFeatured: true
   },
