@@ -251,6 +251,19 @@ export const PROJECTS: Project[] = [
     technologies: ['Angular', 'TypeScript', 'RxJS', 'SCSS', 'Chart.js'],
     imageUrl: '/assets/img/portfolio/stopwatch.webp',
     isFeatured: false
+  },
+  {
+    id: 'finstagran',
+    title: 'Finstagran',
+    subtitle: 'Social Photo Feed Web Application',
+    category: 'fullstack',
+    description: 'A modern social media photo feed web app built with Angular, Firebase, and SCSS featuring user authentication, photo uploads, likes, and responsive design.',
+    impact: 'Full user lifecycle with real-time Firebase Auth and Firestore syncing.',
+    technologies: ['Angular', 'TypeScript', 'Firebase', 'SCSS', 'RxJS'],
+    imageUrl: '/assets/img/portfolio/instaclone.webp',
+    demoUrl: 'https://finstagran.web.app/',
+    githubUrl: 'https://github.com/RajdipGhosh99/finstagran',
+    isFeatured: false
   }
 ];
 
